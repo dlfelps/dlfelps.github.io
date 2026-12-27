@@ -190,4 +190,10 @@ var store = [{
         "tags": ["research-tools","reproducibility","latex","python","vouch"],
         "url": "/2026/09/01/vouch.html",
         "teaser": null
+      },{
+        "title": "BuildoutBench: Forecasting data-center campus expansion from satellite images.",
+        "excerpt":"Can you see a data center’s next building coming from space? Abilene, Texas: three years, seen by the Sentinel-2 satellite. In December 2022 this was open land. Two years later it had its first finished data-center roof. A year after that, it was a campus. Growth like this is easy...","categories": [],
+        "tags": ["dataset","sentinel","multispectral","computer-vision","forecast"],
+        "url": "/2026/12/01/buildout.html",
+        "teaser": null
       }]
