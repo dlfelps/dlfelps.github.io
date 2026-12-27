@@ -200,7 +200,7 @@
         
         <h1 id="can-you-see-a-data-centers-next-building-coming-from-space">Can you see a data center’s next building coming from space?</h1>
 
-<p><img src="assets/images/1-abilene.png" alt="Three satellite images of the same land near Abilene, Texas: empty in December 2022, two buildings in December 2024, eight in December 2025" />
+<p><img src="/assets/images/1-abilene.png" alt="Three satellite images of the same land near Abilene, Texas: empty in December 2022, two buildings in December 2024, eight in December 2025" />
 <em>Abilene, Texas: three years, seen by the Sentinel-2 satellite.</em></p>
 
 <p>In December 2022 this was open land. Two years later it had its first finished data-center roof. A year after that, it was a campus.</p>
@@ -215,7 +215,7 @@
 
 <p>The question starts on the day a campus finishes its first roof and repeats every six months. A model may only use what was visible by that day.</p>
 
-<p><img src="assets/images/2-question.png" alt="New Carlisle, Indiana, in September 2024 and August 2025, with finished roofs outlined" />
+<p><img src="/assets/images/2-question.png" alt="New Carlisle, Indiana, in September 2024 and August 2025, with finished roofs outlined" />
 <em>New Carlisle, Indiana. Left: one finished roof (blue outline), others still being roofed. Right: eleven months later, six more in this view are done (yellow).</em></p>
 
 <h2 id="whats-inside">What’s inside</h2>
@@ -233,7 +233,7 @@
 
 <p>Partly. My baseline is deliberately simple. It measures one thing: how much ground within 1 km of the first roof is being worked right now. Shown one case that expanded and one that didn’t, it ranks them correctly about 74% of the time. A coin flip gets 50%. Counting past roofs and how long ago they were finished gets 54%, barely better.</p>
 
-<p><img src="assets/images/3-baseline.png" alt="The ground the baseline sees as being worked, in pink, at four campuses, with finished roofs outlined in blue" />
+<p><img src="/assets/images/3-baseline.png" alt="The ground the baseline sees as being worked, in pink, at four campuses, with finished roofs outlined in blue" />
 <em>Pink is ground the baseline counts as being worked; blue outlines are finished roofs. Each label gives the chance it predicted and what happened. Top: two it got right. Bottom: two it got wrong.</em></p>
 
 <p>The top row shows it working: large building sites around the first roof, and more roofs within a year. The bottom row shows where it fails. In Wisconsin, plowed fields look like construction, and the next building took about a year and a half. In Papillion, Nebraska, a small addition went up on a campus that otherwise looked finished. There is plenty of room to do better.</p>
@@ -250,7 +250,7 @@ pip install numpy
 python get_images.py c047    # one campus, 45 MB; leave out c047 for all 6.7 GB
 </code></pre></div></div>
 
-<p><img src="assets/images/4-github.png" alt="The BuildoutBench page on GitHub" /></p>
+<p><img src="/assets/images/4-github.png" alt="The BuildoutBench page on GitHub" /></p>
 
 <p>If you think I dated a roof wrong, send a pull request. If you checked one and agree, send that too: it is the only way to learn how good the labels are.</p>
 
